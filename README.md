@@ -43,4 +43,4 @@ Owning my part of a shared codebase and following team conventions
 ## 📫 Contact
 
 Open to **junior full-stack and internship roles**. Feel free to reach out:<br>
-📧 0001aaa0002@gmail.com
+📧 maya.7.alhamwi@gmail.com
