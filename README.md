@@ -2,14 +2,26 @@
 
 **Junior Full-Stack Developer** · Computer Engineering student
 
-I completed an intensive full-stack training program (**Bytes for Future**), where I shipped real features in team projects. Each member owned one part of the app, and I delivered mine end to end through pull requests and code review.
+I build web apps with React and NestJS, and I'm used to working in real teams: feature branches, pull requests and code review.
 
 ## 🛠 Tech stack
 
-**Frontend:** React · Next.js · TypeScript<br>
-**Backend:** NestJS · Node.js · REST APIs<br>
-**Databases:** MongoDB · PostgreSQL · Prisma<br>
-**Tools:** Git · GitHub
+**Frontend**<br>
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+**Backend**<br>
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat&logo=nestjs&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+
+**Databases**<br>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat&logo=prisma&logoColor=white)
+
+**Tools**<br>
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+
+## 🎓 Training
+
+**Bytes for Future** · Intensive Junior Full-Stack Program · Jul 2026 – Nov 2026<br>
+Built team projects with React, NestJS and TypeScript. Each member owned one part of the app, and I delivered mine end to end through pull requests and code review.
 
 ## 📂 Team projects — my part
 
