@@ -1,6 +1,6 @@
 # Hi, I'm Maya 👋
 
-**Junior Full-Stack Developer** · Computer Engineering student
+**Junior Full-Stack Developer** · Computer Engineering graduate · Salamiyya, Syria
 
 I build web apps with React and NestJS, and I'm used to working in real teams: feature branches, pull requests and code review.
 
@@ -18,10 +18,13 @@ I build web apps with React and NestJS, and I'm used to working in real teams: f
 **Tools**<br>
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 
-## 🎓 Training
+## 🎓 Education & Training
 
 **Bytes for Future** · Intensive Junior Full-Stack Program · Jul 2026 – Nov 2026<br>
 Built team projects with React, NestJS and TypeScript. Each member owned one part of the app, and I delivered mine end to end through pull requests and code review.
+
+**University of Aleppo** · B.Sc. in Computer Engineering · 2025<br>
+Faculty of Electrical and Electronic Engineering
 
 ## 📂 Team projects — my part
 
